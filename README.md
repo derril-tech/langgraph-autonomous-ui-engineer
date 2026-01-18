@@ -1,8 +1,6 @@
 # 🎨 Autonomous UI Engineer
 **Powered by LangGraph + OpenAI**
 
-🌐 **[View Live Application](https://langgraph-autonomous-ui-engineer-we.vercel.app)**
-
 > **Describe a UI component in plain English. Watch it build itself—complete with validation, versioning, and instant preview.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -271,7 +269,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-[Live Demo](https://langgraph-autonomous-ui-engineer-we.vercel.app) 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
 </div>
